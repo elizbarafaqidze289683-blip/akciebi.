@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.geomarket.fs.kg/sitemap.xml
+Sitemap: https://geodeals.vercel.app/sitemap.xml

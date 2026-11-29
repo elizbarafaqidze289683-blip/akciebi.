@@ -560,7 +560,8 @@ function buildListingTitle(category,values,store){
   'ტანსაცმელი':pick('clothing_type','gender','size'),
   'ავეჯი':pick('furniture_type','material'),
   'პროდუქტები':pick('food_type','food_weight'),
-  'ბინების ყიდვა-გაყიდვა, გაქირავება და გირაო':pick('property_deal','property_rooms','property_area'),\n  'მოტოციკლები':pick('car_make','car_model','year'),\n  'ავტონაწილები':pick('part_type','part_brand','part_model'),\n  'სპორტი და დასვენება':pick('sport_type','item_brand','item_model'),\n  'საბავშვო ნივთები':pick('kids_type','item_brand','item_model'),
+  'ბინების ყიდვა-გაყიდვა, გაქირავება და გირაო':pick('property_deal','property_rooms','property_area'),
+  'მოტოციკლები':pick('car_make','car_model','year'),\n  'ავტონაწილები':pick('part_type','part_brand','part_model'),\n  'სპორტი და დასვენება':pick('sport_type','item_brand','item_model'),\n  'საბავშვო ნივთები':pick('kids_type','item_brand','item_model'),
   'სხვა':pick('item_type','item_material','item_color')
  };
  return (byCategory[category]||'').trim()||store||category||'განცხადება';
